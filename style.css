@@ -1,0 +1,75 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+}
+
+header{
+    text-align: center;
+}
+
+.colour{
+    text-align: center;
+}
+
+.base{
+    justify-content: center;
+    display: flex;
+}
+
+.hex-input{
+    width: 100px;
+    padding: 10px;
+}
+
+.input-button{
+    margin-top: 10px;
+    border: 0;
+    color: white;
+    background-color: blue;
+    padding: 10px;
+    border-radius: 10px;
+    transition: padding 0.2s;
+}
+
+.input-button:hover{
+    padding: 12px;
+}
+
+.base-colour{
+    background-color: red;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 200px;
+}
+
+.comp{
+    justify-content: center;
+    display: flex;
+}
+
+.comp-colour{
+    background-color: red;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 200px;    
+}
+
+.triad{
+    justify-content: center;
+    display:flex;
+    gap: 5px;
+}
+
+.triad1{
+    background-color: red;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 200px;
+}
+
+.triad2{
+    background-color: red;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 200px;
+}

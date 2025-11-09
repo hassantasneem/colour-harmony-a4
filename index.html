@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colour Harmonies!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Colour Harmonies Finder!</h1>
+    </header>
+
+    <div class="colour">
+        <h2>Input a colour in hex</h2>
+        <div class="input">
+            <input class="hex-input" type="text" id="hex-input" placeholder="Enter hex..">
+            <button class="input-button" id="find-button">Find Harmony</button>
+        </div>
+
+        <h2>Base HSL</h2>
+        <div class="base">
+            <div class="base-colour" id="base"></div>
+        </div>
+
+        <h2>Complementary HSL</h2>
+        <div class="comp">
+            <div class="comp-colour" id="c"></div>
+        </div>
+
+        <h2>Triadic Colours</h2>
+
+        <div class="triad">
+            <span>
+                <div class="triad1" id="t1"></div>
+            </span>
+
+            <span>
+                <div class="triad2" id="t2"></div>
+            </span>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
